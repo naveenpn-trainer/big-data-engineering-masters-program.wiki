@@ -26,3 +26,8 @@ pip install -r requirements.txt
 ```
 
 
+# Reference Materials
+
+https://blog.naveenpn.com/scala-project-using-maven-in-intellij-idea
+
+
